@@ -1,0 +1,191 @@
+{
+  "generator_script": "training/generate_dataset_v3.py",
+  "matching_colab_trainer": "training/train_colab_v3.py",
+  "seed": 42,
+  "patch_size": 48,
+  "num_classes": 11,
+  "classes": {
+    "0": "digit_0",
+    "1": "digit_1",
+    "2": "digit_2",
+    "3": "digit_3",
+    "4": "digit_4",
+    "5": "digit_5",
+    "6": "digit_6",
+    "7": "digit_7",
+    "8": "digit_8",
+    "9": "digit_9",
+    "10": "empty_or_noise_edge_only"
+  },
+  "colab_full_dataset_spec": {
+    "total_samples": 157291,
+    "train_samples": 141564,
+    "val_samples": 15727,
+    "printed_multi_font_colored": 120000,
+    "mnist_train_only": 20000,
+    "usps_train_only": 7291,
+    "class10_hard_negative_noise": 10000,
+    "validated_font_variants": 660,
+    "modern_ui_thin_light_variants": 464,
+    "ui_font_oversample_ratio": 0.55,
+    "exact_runtime_lab_delta_e_ratio": 0.5
+  },
+  "augmentation_policy": {
+    "rotation_deg": [
+      -9.0,
+      9.0
+    ],
+    "shear_x": [
+      -0.09,
+      0.09
+    ],
+    "shear_y": [
+      -0.05,
+      0.05
+    ],
+    "scale_x": [
+      0.84,
+      1.2
+    ],
+    "scale_y": [
+      0.9,
+      1.12
+    ],
+    "cutout_disabled": true,
+    "reason_no_cutout": "Avoid erasing top horizontal bar of digit '7' into thin digit '1'.",
+    "class10_no_center_bar": true
+  },
+  "zero_test_leakage": {
+    "mnist_split_used": "train=True (20,000/60,000); test=False (10,000 untouched)",
+    "usps_split_used": "train=True (7,291/7,291); test=False (2,007 untouched)"
+  },
+  "local_preview_fonts_verified": 65,
+  "sample_verified_fonts": [
+    {
+      "file": "arial.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "arialbd.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "arialbi.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "ariali.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "ARIALN.TTF",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "ARIALNB.TTF",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "ARIALNBI.TTF",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "ARIALNI.TTF",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "bahnschrift.ttf",
+      "weight": 300,
+      "is_modern_ui": true
+    },
+    {
+      "file": "bahnschrift.ttf",
+      "weight": 350,
+      "is_modern_ui": true
+    },
+    {
+      "file": "bahnschrift.ttf",
+      "weight": 400,
+      "is_modern_ui": true
+    },
+    {
+      "file": "bahnschrift.ttf",
+      "weight": 500,
+      "is_modern_ui": true
+    },
+    {
+      "file": "bahnschrift.ttf",
+      "weight": 600,
+      "is_modern_ui": true
+    },
+    {
+      "file": "bahnschrift.ttf",
+      "weight": 700,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-Black.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-BlackItalic.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-Bold.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-BoldItalic.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-ExtraBold.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-ExtraBoldItalic.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-ExtraLight.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-ExtraLightItalic.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-Italic.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-Light.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    },
+    {
+      "file": "BarlowCondensed-LightItalic.ttf",
+      "weight": null,
+      "is_modern_ui": true
+    }
+  ],
+  "proof_image": "reports/dataset_v3_proof.png"
+}

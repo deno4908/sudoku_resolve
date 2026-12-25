@@ -1,0 +1,229 @@
+{
+  "v2": {
+    "v3_660font_val": {
+      "acc_pct": 99.576,
+      "errors": 28,
+      "total": 6600
+    },
+    "unseen_hw_test": {
+      "acc_pct": 99.342,
+      "errors": 79,
+      "total": 12007
+    },
+    "v4_mixed_val": {
+      "acc_pct": 99.076,
+      "errors": 61,
+      "total": 6600
+    },
+    "sudoku_com_cell54": {
+      "pred": 1,
+      "p1_pct": 93.47,
+      "p7_pct": 2.65,
+      "min_conf_pct": 88.66
+    },
+    "real_handwritten_boards": {
+      "img1_paper": {
+        "clues_ok": 60,
+        "clues_total": 62,
+        "clues_pct": 96.77,
+        "all81_ok": 78,
+        "errors": [
+          [
+            0,
+            2,
+            4,
+            0,
+            100.0
+          ],
+          [
+            2,
+            4,
+            1,
+            0,
+            100.0
+          ],
+          [
+            8,
+            6,
+            0,
+            8,
+            47.8
+          ]
+        ]
+      },
+      "img2_stylus": {
+        "clues_ok": 81,
+        "clues_total": 81,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img1_old_pencil": {
+        "clues_ok": 17,
+        "clues_total": 17,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "total_clues_pct": 98.75,
+      "total_clues_ok": 158,
+      "total_clues": 160,
+      "total_cells_pct": 98.77,
+      "total_cells_ok": 240
+    }
+  },
+  "v3": {
+    "v3_660font_val": {
+      "acc_pct": 99.894,
+      "errors": 7,
+      "total": 6600
+    },
+    "unseen_hw_test": {
+      "acc_pct": 99.342,
+      "errors": 79,
+      "total": 12007
+    },
+    "v4_mixed_val": {
+      "acc_pct": 98.561,
+      "errors": 95,
+      "total": 6600
+    },
+    "sudoku_com_cell54": {
+      "pred": 1,
+      "p1_pct": 99.93,
+      "p7_pct": 0.034,
+      "min_conf_pct": 99.93
+    },
+    "real_handwritten_boards": {
+      "img1_paper": {
+        "clues_ok": 60,
+        "clues_total": 62,
+        "clues_pct": 96.77,
+        "all81_ok": 78,
+        "errors": [
+          [
+            0,
+            6,
+            1,
+            7,
+            52.9
+          ],
+          [
+            2,
+            4,
+            1,
+            0,
+            100.0
+          ],
+          [
+            8,
+            6,
+            0,
+            3,
+            57.7
+          ]
+        ]
+      },
+      "img2_stylus": {
+        "clues_ok": 80,
+        "clues_total": 81,
+        "clues_pct": 98.77,
+        "all81_ok": 80,
+        "errors": [
+          [
+            0,
+            5,
+            3,
+            7,
+            52.2
+          ]
+        ]
+      },
+      "img1_old_pencil": {
+        "clues_ok": 17,
+        "clues_total": 17,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "total_clues_pct": 98.12,
+      "total_clues_ok": 157,
+      "total_clues": 160,
+      "total_cells_pct": 98.35,
+      "total_cells_ok": 239
+    }
+  },
+  "v4": {
+    "v3_660font_val": {
+      "acc_pct": 99.909,
+      "errors": 6,
+      "total": 6600
+    },
+    "unseen_hw_test": {
+      "acc_pct": 99.459,
+      "errors": 65,
+      "total": 12007
+    },
+    "v4_mixed_val": {
+      "acc_pct": 99.409,
+      "errors": 39,
+      "total": 6600
+    },
+    "sudoku_com_cell54": {
+      "pred": 1,
+      "p1_pct": 99.81,
+      "p7_pct": 0.147,
+      "min_conf_pct": 99.81
+    },
+    "real_handwritten_boards": {
+      "img1_paper": {
+        "clues_ok": 60,
+        "clues_total": 62,
+        "clues_pct": 96.77,
+        "all81_ok": 78,
+        "errors": [
+          [
+            0,
+            6,
+            1,
+            0,
+            100.0
+          ],
+          [
+            2,
+            4,
+            1,
+            0,
+            100.0
+          ],
+          [
+            8,
+            6,
+            0,
+            3,
+            46.0
+          ]
+        ]
+      },
+      "img2_stylus": {
+        "clues_ok": 81,
+        "clues_total": 81,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img1_old_pencil": {
+        "clues_ok": 17,
+        "clues_total": 17,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "total_clues_pct": 98.75,
+      "total_clues_ok": 158,
+      "total_clues": 160,
+      "total_cells_pct": 98.77,
+      "total_cells_ok": 240
+    }
+  }
+}

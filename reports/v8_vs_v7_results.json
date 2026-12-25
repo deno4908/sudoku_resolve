@@ -1,0 +1,331 @@
+{
+  "v6": {
+    "arch": "ensemble_v5_48",
+    "v3_660font_val": {
+      "acc_pct": 99.909,
+      "errors": 6,
+      "total": 6600
+    },
+    "unseen_hw_test": {
+      "acc_pct": 99.617,
+      "errors": 46,
+      "total": 12007
+    },
+    "unseen_mnist_test": {
+      "acc_pct": 99.81,
+      "errors": 19,
+      "total": 10000
+    },
+    "unseen_usps_test": {
+      "acc_pct": 98.655,
+      "errors": 27,
+      "total": 2007
+    },
+    "ugly_hw_ar_hard_test": {
+      "acc_pct": 90.689,
+      "errors": 1118,
+      "total": 12007
+    },
+    "v6_paper_val": {
+      "acc_pct": 99.761,
+      "errors": 21,
+      "total": 8800
+    },
+    "v7_apex_val": {
+      "acc_pct": 98.291,
+      "errors": 188,
+      "total": 11000
+    },
+    "v8_ugly_ar_val": {
+      "acc_pct": 97.918,
+      "errors": 229,
+      "total": 11000
+    },
+    "sudoku_com_cell54": {
+      "pred": 1,
+      "p1_pct": 99.93,
+      "p7_pct": 0.05,
+      "min_conf_pct": 99.93
+    },
+    "real_handwritten_boards": {
+      "img1_paper": {
+        "clues_ok": 62,
+        "clues_total": 62,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img2_stylus": {
+        "clues_ok": 81,
+        "clues_total": 81,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img1_old_pencil": {
+        "clues_ok": 17,
+        "clues_total": 17,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "total_clues_pct": 100.0,
+      "total_clues_ok": 160,
+      "total_clues": 160,
+      "total_cells_pct": 100.0,
+      "total_cells_ok": 243
+    },
+    "bamboo_notes_board": {
+      "clues_ok": 40,
+      "clues_total": 40,
+      "clues_pct": 100.0,
+      "all81_ok": 81,
+      "solved": true
+    },
+    "shaky_ar_video_single": {
+      "sequences_total": 40,
+      "sequences_solved": 40,
+      "sequences_exact": 37,
+      "sequences_failed": 0,
+      "seq_solve_rate_pct": 100.0,
+      "frames_total": 160,
+      "frames_solved": 98,
+      "frame_solve_rate_pct": 61.25,
+      "best_clue_acc_pct": 98.99,
+      "best_clue_errors": 15
+    }
+  },
+  "v7": {
+    "arch": "ensemble_v7_48",
+    "v3_660font_val": {
+      "acc_pct": 99.909,
+      "errors": 6,
+      "total": 6600
+    },
+    "unseen_hw_test": {
+      "acc_pct": 99.625,
+      "errors": 45,
+      "total": 12007
+    },
+    "unseen_mnist_test": {
+      "acc_pct": 99.82,
+      "errors": 18,
+      "total": 10000
+    },
+    "unseen_usps_test": {
+      "acc_pct": 98.655,
+      "errors": 27,
+      "total": 2007
+    },
+    "ugly_hw_ar_hard_test": {
+      "acc_pct": 90.63,
+      "errors": 1125,
+      "total": 12007
+    },
+    "v6_paper_val": {
+      "acc_pct": 99.761,
+      "errors": 21,
+      "total": 8800
+    },
+    "v7_apex_val": {
+      "acc_pct": 99.609,
+      "errors": 43,
+      "total": 11000
+    },
+    "v8_ugly_ar_val": {
+      "acc_pct": 99.218,
+      "errors": 86,
+      "total": 11000
+    },
+    "sudoku_com_cell54": {
+      "pred": 1,
+      "p1_pct": 99.89,
+      "p7_pct": 0.05,
+      "min_conf_pct": 99.89
+    },
+    "real_handwritten_boards": {
+      "img1_paper": {
+        "clues_ok": 62,
+        "clues_total": 62,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img2_stylus": {
+        "clues_ok": 81,
+        "clues_total": 81,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img1_old_pencil": {
+        "clues_ok": 17,
+        "clues_total": 17,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "total_clues_pct": 100.0,
+      "total_clues_ok": 160,
+      "total_clues": 160,
+      "total_cells_pct": 100.0,
+      "total_cells_ok": 243
+    },
+    "bamboo_notes_board": {
+      "clues_ok": 40,
+      "clues_total": 40,
+      "clues_pct": 100.0,
+      "all81_ok": 81,
+      "solved": true
+    },
+    "shaky_ar_video_single": {
+      "sequences_total": 40,
+      "sequences_solved": 40,
+      "sequences_exact": 37,
+      "sequences_failed": 0,
+      "seq_solve_rate_pct": 100.0,
+      "frames_total": 160,
+      "frames_solved": 103,
+      "frame_solve_rate_pct": 64.38,
+      "best_clue_acc_pct": 98.99,
+      "best_clue_errors": 15
+    }
+  },
+  "v8": {
+    "arch": "ensemble_v8_48",
+    "v3_660font_val": {
+      "acc_pct": 99.864,
+      "errors": 9,
+      "total": 6600
+    },
+    "unseen_hw_test": {
+      "acc_pct": 99.584,
+      "errors": 50,
+      "total": 12007
+    },
+    "unseen_mnist_test": {
+      "acc_pct": 99.78,
+      "errors": 22,
+      "total": 10000
+    },
+    "unseen_usps_test": {
+      "acc_pct": 98.605,
+      "errors": 28,
+      "total": 2007
+    },
+    "ugly_hw_ar_hard_test": {
+      "acc_pct": 95.128,
+      "errors": 585,
+      "total": 12007
+    },
+    "v6_paper_val": {
+      "acc_pct": 99.773,
+      "errors": 20,
+      "total": 8800
+    },
+    "v7_apex_val": {
+      "acc_pct": 99.745,
+      "errors": 28,
+      "total": 11000
+    },
+    "v8_ugly_ar_val": {
+      "acc_pct": 99.591,
+      "errors": 45,
+      "total": 11000
+    },
+    "sudoku_com_cell54": {
+      "pred": 1,
+      "p1_pct": 99.63,
+      "p7_pct": 0.329,
+      "min_conf_pct": 99.28
+    },
+    "real_handwritten_boards": {
+      "img1_paper": {
+        "clues_ok": 62,
+        "clues_total": 62,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img2_stylus": {
+        "clues_ok": 81,
+        "clues_total": 81,
+        "clues_pct": 100.0,
+        "all81_ok": 81,
+        "errors": []
+      },
+      "img1_old_pencil": {
+        "clues_ok": 16,
+        "clues_total": 17,
+        "clues_pct": 94.12,
+        "all81_ok": 80,
+        "errors": [
+          [
+            3,
+            4,
+            6,
+            1,
+            49.6
+          ]
+        ]
+      },
+      "total_clues_pct": 99.38,
+      "total_clues_ok": 159,
+      "total_clues": 160,
+      "total_cells_pct": 99.59,
+      "total_cells_ok": 242
+    },
+    "bamboo_notes_board": {
+      "clues_ok": 40,
+      "clues_total": 40,
+      "clues_pct": 100.0,
+      "all81_ok": 81,
+      "solved": true
+    },
+    "shaky_ar_video_single": {
+      "sequences_total": 40,
+      "sequences_solved": 39,
+      "sequences_exact": 37,
+      "sequences_failed": 1,
+      "seq_solve_rate_pct": 97.5,
+      "frames_total": 160,
+      "frames_solved": 102,
+      "frame_solve_rate_pct": 63.75,
+      "best_clue_acc_pct": 98.85,
+      "best_clue_errors": 17
+    },
+    "shaky_ar_video_v8_fused": {
+      "sequences_total": 40,
+      "sequences_solved": 40,
+      "sequences_exact": 38,
+      "sequences_failed": 0,
+      "seq_solve_rate_pct": 100.0,
+      "frames_total": 160,
+      "frames_solved": 148,
+      "frame_solve_rate_pct": 92.5,
+      "best_clue_acc_pct": 99.73,
+      "best_clue_errors": 4
+    }
+  },
+  "v8_vs_v7_summary": {
+    "ugly_hard_err_v7": 1125,
+    "ugly_hard_err_v8": 585,
+    "ugly_hard_err_reduction_x": 1.92,
+    "v8_val_err_v7": 86,
+    "v8_val_err_v8": 45,
+    "v8_val_err_reduction_x": 1.91,
+    "ar_video_seq_fail_v7": 0,
+    "ar_video_seq_fail_v8": 0,
+    "ar_video_fail_reduction_x": 1.0,
+    "ar_video_clue_err_v7": 15,
+    "ar_video_clue_err_v8": 4,
+    "ar_video_clue_err_reduction_x": 3.75,
+    "unseen_hw_err_v7": 45,
+    "unseen_hw_err_v8": 50,
+    "font660_err_v7": 6,
+    "font660_err_v8": 9,
+    "ar_video_frame_fail_v7": 57,
+    "ar_video_frame_fail_v8": 12,
+    "ar_video_frame_fail_reduction_x": 4.75
+  }
+}

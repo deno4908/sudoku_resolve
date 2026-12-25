@@ -1,0 +1,77 @@
+# ==============================================================================
+# Python / Pytest / Virtual Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================================================================
+# Android / Gradle / Kotlin Build Artifacts
+# ==============================================================================
+android-app/.gradle/
+android-app/.kotlin/
+android-app/.idea/
+android-app/build/
+android-app/app/build/
+android-app/captures/
+android-app/local.properties
+android-app/*.iml
+android-app/app/*.iml
+*.apk
+*.ap_
+*.aab
+*.dex
+*.jks
+*.keystore
+
+# ==============================================================================
+# Datasets & Training Caches (regenerate via training/generate_dataset*.py)
+# ==============================================================================
+data/*.npz
+data/mnist_raw/
+data/torch_cache/
+
+# ==============================================================================
+# Heavy Training Checkpoints, Old Backups & Temp ONNX Benchmarks
+# ==============================================================================
+saved_models/*_checkpoint/
+saved_models/_*.onnx
+saved_models/sudoku_v3_int8.onnx
+saved_models/sudoku_v7_apex4_int8.onnx
+saved_models/sudoku_v8_fast.onnx
+saved_models/sudoku_v8_ultra6_int8.onnx
+
+# Uncomment the 2 lines below if you prefer NOT to push 70–85 MB Python weights
+# (GitHub warns >50 MB, hard limit is 100 MB; keeping them lets the server run out-of-the-box):
+# saved_models/digit_cnn.pt
+# saved_models/digit_knn.joblib
+
+# ==============================================================================
+# Secrets, Logs, IDE & OS Junk
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

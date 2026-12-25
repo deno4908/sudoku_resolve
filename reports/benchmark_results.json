@@ -1,0 +1,169 @@
+{
+  "device": "CUDA (NVIDIA GeForce GTX 1650)",
+  "val_digit": {
+    "cnn": {
+      "val_samples": 19321,
+      "accuracy": 0.9963,
+      "macro_f1": 0.9964,
+      "ms_per_81_cells": 24.35
+    },
+    "knn": {
+      "val_samples": 6600,
+      "accuracy": 0.9662,
+      "macro_f1": 0.967,
+      "ms_per_81_cells": 44.24
+    }
+  },
+  "scenarios": {
+    "light_screenshot": {
+      "cnn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 361.63
+      },
+      "knn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 380.74
+      }
+    },
+    "dark_screenshot": {
+      "cnn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 347.56
+      },
+      "knn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 364.34
+      }
+    },
+    "colored_rainbow": {
+      "cnn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 413.48
+      },
+      "knn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 430.37
+      }
+    },
+    "perspective_tilt": {
+      "cnn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 395.98
+      },
+      "knn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 419.97
+      }
+    },
+    "shadow_lowlight": {
+      "cnn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 489.32
+      },
+      "knn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 494.39
+      }
+    },
+    "blur_noise": {
+      "cnn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 423.78
+      },
+      "knn": {
+        "total_boards": 10,
+        "detect_rate": 1.0,
+        "cell_accuracy": 1.0,
+        "solve_rate": 1.0,
+        "avg_latency_ms": 440.82
+      }
+    }
+  },
+  "multi_size": {
+    "3x3": {
+      "detected_grid_size": 3,
+      "status": "solved",
+      "cell_accuracy": 1.0,
+      "latency_ms": 588.04
+    },
+    "4x4": {
+      "detected_grid_size": 4,
+      "status": "solved",
+      "cell_accuracy": 1.0,
+      "latency_ms": 154.77
+    },
+    "6x6": {
+      "detected_grid_size": 6,
+      "status": "solved",
+      "cell_accuracy": 1.0,
+      "latency_ms": 370.7
+    },
+    "12x12": {
+      "detected_grid_size": 12,
+      "status": "solved",
+      "cell_accuracy": 1.0,
+      "latency_ms": 625.84
+    },
+    "16x16": {
+      "detected_grid_size": 16,
+      "status": "solved",
+      "cell_accuracy": 1.0,
+      "latency_ms": 1320.19
+    },
+    "25x25": {
+      "detected_grid_size": 25,
+      "status": "solved",
+      "cell_accuracy": 1.0,
+      "latency_ms": 1456.11
+    }
+  },
+  "overall": {
+    "cnn": {
+      "total_boards": 60,
+      "detect_rate": 1.0,
+      "cell_accuracy": 1.0,
+      "solve_rate": 1.0,
+      "avg_latency_ms": 405.29
+    },
+    "knn": {
+      "total_boards": 60,
+      "detect_rate": 1.0,
+      "cell_accuracy": 1.0,
+      "solve_rate": 1.0,
+      "avg_latency_ms": 421.77
+    }
+  }
+}
